@@ -11,7 +11,7 @@
 
 - [Wireshark CSV Triage](https://github.com/BonM2/wireshark-csv-triage) — Analyze Wireshark CSV exports for potential port scans.
 - [Windows Auth Log Triage](https://github.com/BonM2/windows-auth-log-triage) — Review failed and successful Windows logons.
-- **Mini 2FA App** — A Python desktop app that generates time-based one-time passwords (TOTP).
+- [**Mini 2FA App**](https://github.com/BonM2/python-totp-generator) — A Python desktop app that generates time-based one-time passwords (TOTP).
 
 ## Languages and tools
 
