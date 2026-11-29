@@ -6,6 +6,7 @@
 
 - 🔍 I’m learning to investigate suspicious network traffic and Windows logon activity.
 - 🛠️ I build small Python tools to practice what I learn.
+- 📖 Able to read and trace JavaScript code to understand script behavior.
 
 ## Connect with me
 
@@ -20,12 +21,15 @@
 - [**Mini 2FA App**](https://github.com/BonM2/python-totp-generator) — A Python desktop app that generates time-based one-time passwords (TOTP).
 
 ## Languages and tools
-## Programming Languages
+
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Reading-F7DF1E?logo=javascript&logoColor=black)
 
-## Tools
+### Libraries & Tools
 
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-049FD9?logo=cisco&logoColor=white)
