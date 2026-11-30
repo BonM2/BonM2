@@ -15,9 +15,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lenguyenquocbao2005@gmail.com)
 
 ## Featured projects
-
-- [Wireshark CSV Triage](https://github.com/BonM2/wireshark-csv-triage) — Analyze Wireshark CSV exports for potential port scans.
-- [Windows Auth Log Triage](https://github.com/BonM2/windows-auth-log-triage) — Review failed and successful Windows logons.
+- [**SOC Network Traffic Analysis**](https://github.com/BonM2/soc-network-traffic-analysis) — Analyze network traffic captures to identify port scans, anomalies, and malicious connections.
 - [**Mini 2FA App**](https://github.com/BonM2/python-totp-generator) — A Python desktop app that generates time-based one-time passwords (TOTP).
 
 ## Languages and tools
